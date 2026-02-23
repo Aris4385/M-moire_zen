@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Mémoire Zen • Style Swag</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ÉCRAN D'ACCUEIL -->
+    <div class="overlay" id="ecran-accueil">
+        <div class="logo">
+            <span class="logo-emoji">🧠</span>
+        </div>
+        <h1>TEST<br>MÉMOIRE</h1>
+        <div class="regles">
+            <div class="regle-item">
+                <span class="regle-num">1</span>
+                <span>Regarde le motif</span>
+            </div>
+            <div class="regle-item">
+                <span class="regle-num">2</span>
+                <span>Répète en tapant</span>
+            </div>
+            <div class="regle-item">
+                <span class="regle-num">⏱️</span>
+                <span>5 secondes par niveau</span>
+            </div>
+        </div>
+        <button class="btn-swag" onclick="demarrerJeu()">
+            <span>🚀</span> COMMENCER
+        </button>
+        <p class="credit">Créé par YUTHARI</p>
+    </div>
+
+    <!-- ÉCRAN GAME OVER -->
+    <div class="overlay cache" id="ecran-game-over">
+        <div class="game-over-emoji">💥</div>
+        <h2>GAME OVER</h2>
+        <div class="score-final">
+            <div class="stat-final">
+                <span class="stat-label">Niveau</span>
+                <span class="stat-valeur" id="niveau-final">1</span>
+            </div>
+            <div class="stat-final">
+                <span class="stat-label">Record</span>
+                <span class="stat-valeur" id="record-final">1</span>
+            </div>
+        </div>
+        <button class="btn-swag" onclick="demarrerJeu()">
+            <span>🔄</span> REJOUER
+        </button>
+    </div>
+
+    <!-- ZONE DE JEU -->
+    <div class="conteneur-jeu">
+        <div class="en-tete">
+            <div class="stat-module">
+                <div class="stat-icon">📊</div>
+                <div class="stat-info">
+                    <span class="stat-titre">Niveau</span>
+                    <span class="stat-chiffre" id="niveau">1</span>
+                </div>
+            </div>
+            
+            <!-- NOUVEAU : Module Timer -->
+            <div class="stat-module timer-module" id="module-timer">
+                <div class="stat-icon">⏱️</div>
+                <div class="stat-info">
+                    <span class="stat-titre">Temps</span>
+                    <span class="stat-chiffre" id="timer">5</span>
+                </div>
+                <div class="timer-barre" id="timer-barre"></div>
+            </div>
+            
+            <div class="stat-module record">
+                <div class="stat-icon">🏆</div>
+                <div class="stat-info">
+                    <span class="stat-titre">Record</span>
+                    <span class="stat-chiffre" id="record">1</span>
+                </div>
+            </div>
+        </div>
+        <div id="grille-container"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
